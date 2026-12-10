@@ -1,0 +1,5 @@
+cohort,n,individuals_with_new_term,individuals_with_new_present_term,individuals_with_new_absent_term,new_terms_total,new_present_terms_total,new_absent_terms_total,new_terms_per_individual,new_present_terms_per_individual,new_absent_terms_per_individual
+SOCS1,28,25,16,18,72,25,47,2.5714285714285716,0.8928571428571429,1.6785714285714286
+APDS1,38,37,36,30,133,74,59,3.5,1.9473684210526316,1.5526315789473684
+NFKB1,44,17,14,3,28,25,3,0.6363636363636364,0.5681818181818182,0.06818181818181818
+all cohorts,110,79,66,51,233,124,109,2.118181818181818,1.1272727272727272,0.990909090909091
