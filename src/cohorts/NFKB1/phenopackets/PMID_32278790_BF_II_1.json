@@ -31,12 +31,6 @@
     },
     {
       "type": {
-        "id": "HP:0030387",
-        "label": "Increased class-switched memory B cell proportion"
-      }
-    },
-    {
-      "type": {
         "id": "HP:5210341",
         "label": "Granulomatous lymphocytic interstitial lung disease"
       }
@@ -81,6 +75,12 @@
       "type": {
         "id": "HP:0033207",
         "label": "Increased CD21low B cell proportion"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0030388",
+        "label": "Decreased class-switched memory B cell proportion"
       }
     },
     {

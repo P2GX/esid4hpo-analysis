@@ -1,8 +1,8 @@
 {
   "id": "PMID_36105815_I87S_1",
   "subject": {
-    "id": "I87S/1",
-    "sex": "UNKNOWN_SEX"
+    "id": "I87S_1",
+    "sex": "FEMALE"
   },
   "phenotypicFeatures": [
     {
@@ -180,7 +180,7 @@
         },
         "genomicInterpretations": [
           {
-            "subjectOrBiosampleId": "I87S/1",
+            "subjectOrBiosampleId": "I87S_1",
             "interpretationStatus": "CAUSATIVE",
             "variantInterpretation": {
               "acmgPathogenicityClassification": "PATHOGENIC",

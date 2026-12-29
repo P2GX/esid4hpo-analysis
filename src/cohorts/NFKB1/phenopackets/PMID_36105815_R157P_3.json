@@ -1,8 +1,8 @@
 {
   "id": "PMID_36105815_R157P_3",
   "subject": {
-    "id": "R157P/3",
-    "sex": "UNKNOWN_SEX"
+    "id": "R157P_3",
+    "sex": "FEMALE"
   },
   "phenotypicFeatures": [
     {
@@ -55,7 +55,7 @@
         },
         "genomicInterpretations": [
           {
-            "subjectOrBiosampleId": "R157P/3",
+            "subjectOrBiosampleId": "R157P_3",
             "interpretationStatus": "CAUSATIVE",
             "variantInterpretation": {
               "acmgPathogenicityClassification": "PATHOGENIC",

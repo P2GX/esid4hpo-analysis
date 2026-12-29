@@ -1,8 +1,8 @@
 {
   "id": "PMID_36105815_G64V_1",
   "subject": {
-    "id": "G64V/1",
-    "sex": "UNKNOWN_SEX"
+    "id": "G64V_1",
+    "sex": "FEMALE"
   },
   "phenotypicFeatures": [
     {
@@ -56,7 +56,7 @@
         },
         "genomicInterpretations": [
           {
-            "subjectOrBiosampleId": "G64V/1",
+            "subjectOrBiosampleId": "G64V_1",
             "interpretationStatus": "CAUSATIVE",
             "variantInterpretation": {
               "acmgPathogenicityClassification": "PATHOGENIC",

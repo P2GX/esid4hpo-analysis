@@ -55,12 +55,6 @@
     },
     {
       "type": {
-        "id": "HP:5210012",
-        "label": "Recurrent Streptococcus pneumoniae infection"
-      }
-    },
-    {
-      "type": {
         "id": "HP:0001973",
         "label": "Autoimmune thrombocytopenia"
       }
@@ -75,6 +69,12 @@
       "type": {
         "id": "HP:0010976",
         "label": "Decreased total B cell count"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0020096",
+        "label": "Recurrent streptococcal infections"
       }
     },
     {

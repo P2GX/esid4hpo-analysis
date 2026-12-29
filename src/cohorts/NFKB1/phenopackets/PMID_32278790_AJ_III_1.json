@@ -13,8 +13,14 @@
     },
     {
       "type": {
-        "id": "HP:0030683",
-        "label": "Recurrent bacterial vaginosis"
+        "id": "HP:5210201",
+        "label": "Unusual bacterial vaginal infection"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:5210203",
+        "label": "Unusual fungal vaginal infection"
       }
     },
     {
@@ -33,7 +39,8 @@
       "type": {
         "id": "HP:0002088",
         "label": "Abnormal lung morphology"
-      }
+      },
+      "excluded": true
     },
     {
       "type": {

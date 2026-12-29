@@ -1,8 +1,8 @@
 {
   "id": "PMID_36105815_H67Y_1",
   "subject": {
-    "id": "H67Y/1",
-    "sex": "UNKNOWN_SEX"
+    "id": "H67Y_1",
+    "sex": "FEMALE"
   },
   "phenotypicFeatures": [
     {
@@ -97,7 +97,7 @@
         },
         "genomicInterpretations": [
           {
-            "subjectOrBiosampleId": "H67Y/1",
+            "subjectOrBiosampleId": "H67Y_1",
             "interpretationStatus": "CAUSATIVE",
             "variantInterpretation": {
               "acmgPathogenicityClassification": "PATHOGENIC",

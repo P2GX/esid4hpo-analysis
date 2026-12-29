@@ -13,12 +13,6 @@
     },
     {
       "type": {
-        "id": "HP:0034035",
-        "label": "Pharyngeal exudate"
-      }
-    },
-    {
-      "type": {
         "id": "HP:0100633",
         "label": "Esophagitis"
       }
@@ -31,8 +25,8 @@
     },
     {
       "type": {
-        "id": "HP:0025615",
-        "label": "Abscess"
+        "id": "HP:6000288",
+        "label": "Deep neck abscess"
       }
     },
     {

@@ -13,12 +13,6 @@
     },
     {
       "type": {
-        "id": "HP:0031123",
-        "label": "Recurrent gastroenteritis"
-      }
-    },
-    {
-      "type": {
         "id": "HP:0030078",
         "label": "Lung adenocarcinoma"
       }
@@ -57,6 +51,12 @@
       "type": {
         "id": "HP:0001744",
         "label": "Splenomegaly"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:5210176",
+        "label": "Unusual bacterial gastroenteritis"
       }
     },
     {

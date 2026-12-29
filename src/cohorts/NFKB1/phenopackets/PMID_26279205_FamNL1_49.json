@@ -21,7 +21,8 @@
       "type": {
         "id": "HP:0002720",
         "label": "Decreased circulating IgA concentration"
-      }
+      },
+      "excluded": true
     },
     {
       "type": {

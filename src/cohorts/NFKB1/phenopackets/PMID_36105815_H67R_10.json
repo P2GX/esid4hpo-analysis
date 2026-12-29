@@ -1,8 +1,8 @@
 {
   "id": "PMID_36105815_H67R_10",
   "subject": {
-    "id": "H67R/10",
-    "sex": "UNKNOWN_SEX"
+    "id": "H67R_10",
+    "sex": "MALE"
   },
   "phenotypicFeatures": [
     {
@@ -41,7 +41,7 @@
         },
         "genomicInterpretations": [
           {
-            "subjectOrBiosampleId": "H67R/10",
+            "subjectOrBiosampleId": "H67R_10",
             "interpretationStatus": "CAUSATIVE",
             "variantInterpretation": {
               "acmgPathogenicityClassification": "PATHOGENIC",
