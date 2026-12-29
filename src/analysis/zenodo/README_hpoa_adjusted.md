@@ -2,7 +2,7 @@
 
 Annotation corpus files (`phenotype.hpoa` format) generated for the ESID4HPO evaluation of
 expert HPO curation in inborn errors of immunity. They are the knowledge bases against which
-LIRICAL ranked the 118 published individuals with SOCS1 haploinsufficiency (OMIM:619375),
+LIRICAL ranked the 110 published individuals with SOCS1 haploinsufficiency (OMIM:619375),
 activated PI3Kδ syndrome 1 (OMIM:615513) and NFKB1 haploinsufficiency (OMIM:616576), and the
 frequency tables of the information-content analysis.
 
