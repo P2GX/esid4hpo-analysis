@@ -30,52 +30,26 @@
     },
     {
       "type": {
-        "id": "HP:0002720",
-        "label": "Decreased circulating IgA concentration"
-      }
-    },
-    {
-      "type": {
-        "id": "HP:0002850",
-        "label": "Decreased circulating IgM concentration"
-      }
-    },
-    {
-      "type": {
-        "id": "HP:0410242",
-        "label": "Abnormal circulating IgG concentration"
-      },
-      "excluded": true
-    },
-    {
-      "type": {
         "id": "HP:0011839",
         "label": "Abnormal total T cell number"
       }
     },
     {
       "type": {
-        "id": "HP:0010975",
-        "label": "Abnormal total B cell count"
-      },
-      "excluded": true
-    },
-    {
-      "type": {
-        "id": "HP:5210417",
-        "label": "Increased total CD4+ T cell count"
+        "id": "HP:0010976",
+        "label": "Decreased total B cell count"
       }
     },
     {
       "type": {
-        "id": "HP:5210427",
-        "label": "Increased total CD8+ T cell count"
+        "id": "HP:0032219",
+        "label": "Increased total CD4+ T cell proportion"
       }
     },
     {
       "type": {
-        "id": "HP:0033222",
-        "label": "Inverted CD4:CD8 ratio"
+        "id": "HP:0025836",
+        "label": "Increased total CD8+ T cell proportion"
       }
     },
     {
@@ -105,21 +79,8 @@
     },
     {
       "type": {
-        "id": "HP:0030783",
-        "label": "Increased circulating interleukin 6 concentration"
-      },
-      "excluded": true
-    },
-    {
-      "type": {
         "id": "HP:0002960",
         "label": "Autoimmunity"
-      }
-    },
-    {
-      "type": {
-        "id": "HP:0031956",
-        "label": "Elevated circulating aspartate aminotransferase concentration"
       }
     },
     {
@@ -143,7 +104,7 @@
   ],
   "interpretations": [
     {
-      "id": "gZAfYiqseoO0vlozCsyvkho0",
+      "id": "1cfBLWXo9xm9QCxuhXccZmll",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
@@ -204,20 +165,20 @@
       },
       "onset": {
         "age": {
-          "iso8601duration": "P5M"
+          "iso8601duration": "P5Y"
         }
       }
     }
   ],
   "metaData": {
-    "created": "2026-07-19T12:36:27.982684Z",
+    "created": "2026-12-14T20:55:49.498394Z",
     "createdBy": "0009-0004-8124-8864",
     "resources": [
       {
         "id": "hp",
         "name": "human phenotype ontology",
         "url": "http://purl.obolibrary.org/obo/hp.owl",
-        "version": "2026-06-23",
+        "version": "2026-12-09",
         "namespacePrefix": "HP",
         "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
       },
@@ -246,7 +207,7 @@
         "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
       }
     ],
-    "phenopacketSchemaVersion": "2",
+    "phenopacketSchemaVersion": "2.0.2",
     "externalReferences": [
       {
         "id": "PMID:36890397",

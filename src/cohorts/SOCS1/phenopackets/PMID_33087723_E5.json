@@ -183,16 +183,15 @@
     },
     {
       "type": {
-        "id": "HP:0030384",
-        "label": "Decreased marginal zone B cell proportion"
+        "id": "HP:0030388",
+        "label": "Decreased class-switched memory B cell proportion"
       }
     },
     {
       "type": {
-        "id": "HP:0030386",
-        "label": "Abnormal class-switched memory B cell proportion"
-      },
-      "excluded": true
+        "id": "HP:0030384",
+        "label": "Decreased marginal zone B cell proportion"
+      }
     },
     {
       "type": {
@@ -230,7 +229,7 @@
   ],
   "interpretations": [
     {
-      "id": "gPnkDBjRqKXordVOw5XURPE4",
+      "id": "ybylUhgiiYVcunoOJGIbF2Vd",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
@@ -297,14 +296,14 @@
     }
   ],
   "metaData": {
-    "created": "2026-07-19T12:36:27.982227Z",
+    "created": "2026-12-14T20:55:49.497319Z",
     "createdBy": "0009-0004-8124-8864",
     "resources": [
       {
         "id": "hp",
         "name": "human phenotype ontology",
         "url": "http://purl.obolibrary.org/obo/hp.owl",
-        "version": "2026-06-23",
+        "version": "2026-12-09",
         "namespacePrefix": "HP",
         "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
       },
@@ -333,7 +332,7 @@
         "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
       }
     ],
-    "phenopacketSchemaVersion": "2",
+    "phenopacketSchemaVersion": "2.0.2",
     "externalReferences": [
       {
         "id": "PMID:33087723",

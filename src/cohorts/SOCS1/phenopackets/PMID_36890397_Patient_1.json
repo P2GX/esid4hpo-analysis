@@ -91,10 +91,9 @@
     },
     {
       "type": {
-        "id": "HP:0031399",
-        "label": "Abnormal double-negative T cell proportion"
-      },
-      "excluded": true
+        "id": "HP:0002851",
+        "label": "Increased double-negative T cell number"
+      }
     },
     {
       "type": {
@@ -180,7 +179,7 @@
   ],
   "interpretations": [
     {
-      "id": "0lgFvcAJDQomKcPUcmKHjWZZ",
+      "id": "2ydb9dFgWvohHdKXNDixQwCM",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
@@ -247,14 +246,14 @@
     }
   ],
   "metaData": {
-    "created": "2026-07-19T12:36:27.982627Z",
+    "created": "2026-12-14T20:55:49.498260Z",
     "createdBy": "0009-0004-8124-8864",
     "resources": [
       {
         "id": "hp",
         "name": "human phenotype ontology",
         "url": "http://purl.obolibrary.org/obo/hp.owl",
-        "version": "2026-06-23",
+        "version": "2026-12-09",
         "namespacePrefix": "HP",
         "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
       },
@@ -283,7 +282,7 @@
         "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
       }
     ],
-    "phenopacketSchemaVersion": "2",
+    "phenopacketSchemaVersion": "2.0.2",
     "externalReferences": [
       {
         "id": "PMID:36890397",
