@@ -3,7 +3,7 @@
   "diseaseList": [
     {
       "diseaseId": "OMIM:615513",
-      "diseaseLabel": "APDS1",
+      "diseaseLabel": "Immunodeficiency 14A, autosomal dominant",
       "modeOfInheritanceList": [
         {
           "hpoId": "HP:0000006",
@@ -52,10 +52,6 @@
     {
       "hpoLabel": "Unusual oral cavity infection",
       "hpoId": "HP:5210280"
-    },
-    {
-      "hpoLabel": "Recurrent aphthous stomatitis",
-      "hpoId": "HP:0011107"
     },
     {
       "hpoLabel": "Abnormality of the dentition",
@@ -182,16 +178,8 @@
       "hpoId": "HP:5210427"
     },
     {
-      "hpoLabel": "Increased total CD8+ T cell proportion",
-      "hpoId": "HP:0025836"
-    },
-    {
       "hpoLabel": "Decreased total CD8+ T cell count",
       "hpoId": "HP:5210426"
-    },
-    {
-      "hpoLabel": "Decreased total CD8+ T cell proportion",
-      "hpoId": "HP:0005415"
     },
     {
       "hpoLabel": "Increased naive B cell proportion",
@@ -330,10 +318,6 @@
       "hpoId": "HP:0001081"
     },
     {
-      "hpoLabel": "Abnormal liver morphology",
-      "hpoId": "HP:0410042"
-    },
-    {
       "hpoLabel": "Hepatomegaly",
       "hpoId": "HP:0002240"
     },
@@ -358,12 +342,12 @@
       "hpoId": "HP:0031950"
     },
     {
-      "hpoLabel": "Bronchiolitis obliterans",
-      "hpoId": "HP:0011946"
-    },
-    {
       "hpoLabel": "Recurrent lower respiratory tract infections",
       "hpoId": "HP:0002783"
+    },
+    {
+      "hpoLabel": "Recurrent streptococcal infections",
+      "hpoId": "HP:0020096"
     },
     {
       "hpoLabel": "Recurrent streptococcus pneumoniae infections",
@@ -372,10 +356,6 @@
     {
       "hpoLabel": "Recurrent sinopulmonary infections",
       "hpoId": "HP:0005425"
-    },
-    {
-      "hpoLabel": "Unusual lower respiratory tract infection",
-      "hpoId": "HP:5210123"
     },
     {
       "hpoLabel": "Unusual bronchiolitis",
@@ -522,20 +502,16 @@
       "hpoId": "HP:0410301"
     },
     {
+      "hpoLabel": "Decreased circulating specific pneumococcal antibody concentration",
+      "hpoId": "HP:0012476"
+    },
+    {
       "hpoLabel": "Complete or near-complete absence of specific antibody response to protein-conjugated Haemophilus influenzae type b vaccine",
       "hpoId": "HP:0410303"
     },
     {
-      "hpoLabel": "Complete or near-complete absence of specific antibody response to protein-conjugated meningococcus vaccine",
-      "hpoId": "HP:0410304"
-    },
-    {
       "hpoLabel": "Partial absence of specific antibody response to protein-conjugated Haemophilus influenzae type b vaccine",
       "hpoId": "HP:0410305"
-    },
-    {
-      "hpoLabel": "Partial absence of specific antibody response to protein-conjugated meningococcus vaccine",
-      "hpoId": "HP:0410306"
     },
     {
       "hpoLabel": "BCG-associated disease",
@@ -718,10 +694,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -798,15 +770,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -998,15 +962,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -1071,10 +1027,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -1450,19 +1402,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -1658,14 +1598,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -1743,10 +1675,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -2010,10 +1938,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -2138,62 +2062,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -2210,7 +2078,39 @@
           "modifiers": []
         },
         {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
           "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Excluded",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Excluded",
           "modifiers": []
         },
         {
@@ -2227,6 +2127,14 @@
         },
         {
           "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
           "modifiers": []
         },
         {
@@ -2478,15 +2386,11 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -2710,10 +2614,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -2790,15 +2690,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -2927,14 +2819,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -3130,15 +3014,11 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -3322,7 +3202,48 @@
           "modifiers": []
         },
         {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
           "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "OnsetAge",
+          "data": "P3Y7M",
           "modifiers": []
         },
         {
@@ -3362,7 +3283,23 @@
           "modifiers": []
         },
         {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
           "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
           "modifiers": []
         },
         {
@@ -3370,30 +3307,6 @@
           "modifiers": []
         },
         {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Na",
           "modifiers": []
         },
@@ -3407,50 +3320,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -3583,14 +3452,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -3783,15 +3644,11 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -4015,10 +3872,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -4095,59 +3948,11 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
         {
           "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
           "modifiers": []
         },
         {
@@ -4175,6 +3980,30 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Excluded",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
           "modifiers": []
         },
@@ -4184,6 +4013,14 @@
         },
         {
           "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
           "modifiers": []
         },
         {
@@ -4435,15 +4272,11 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -4667,47 +4500,8 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
+          "type": "OnsetAge",
+          "data": "P38Y",
           "modifiers": []
         },
         {
@@ -4727,6 +4521,42 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
           "modifiers": []
         },
@@ -4747,15 +4577,8 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
+          "type": "OnsetAge",
+          "data": "P38Y",
           "modifiers": []
         },
         {
@@ -4884,14 +4707,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -5045,10 +4860,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -5320,10 +5131,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -5400,15 +5207,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -5560,15 +5359,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -5725,10 +5516,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -5936,10 +5723,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -6052,15 +5835,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -6224,14 +5999,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -6385,6 +6152,10 @@
         },
         {
           "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -6393,14 +6164,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -6576,10 +6339,6 @@
           "modifiers": []
         },
         {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
           "type": "Na",
           "modifiers": []
         },
@@ -6704,15 +6463,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -6876,14 +6627,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -7037,6 +6780,10 @@
         },
         {
           "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -7096,14 +6843,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -7132,7 +6871,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
+          "type": "Observed",
           "modifiers": []
         },
         {
@@ -7244,10 +6983,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -7356,15 +7091,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -7504,111 +7231,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -7680,7 +7303,39 @@
           "modifiers": []
         },
         {
-          "type": "Observed",
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -7705,6 +7360,66 @@
         },
         {
           "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
           "modifiers": []
         },
         {
@@ -7928,10 +7643,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -8008,10 +7719,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -8020,10 +7727,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -8145,14 +7848,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -8348,15 +8043,11 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -8536,10 +8227,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -8660,15 +8347,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -8864,19 +8543,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -9232,10 +8899,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -9312,6 +8975,58 @@
           "modifiers": []
         },
         {
+          "type": "Excluded",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
           "type": "Na",
           "modifiers": []
         },
@@ -9328,79 +9043,11 @@
           "modifiers": []
         },
         {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
           "type": "Na",
           "modifiers": []
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -9652,15 +9299,11 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -9884,10 +9527,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -9964,15 +9603,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -10137,14 +9768,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -10305,15 +9928,11 @@
           "modifiers": []
         },
         {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -10537,10 +10156,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -10617,15 +10232,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -10765,10 +10372,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -10790,10 +10393,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -10906,10 +10505,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -11165,10 +10760,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -11269,10 +10860,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -11313,10 +10900,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -11421,19 +11004,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -11837,10 +11408,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -11921,15 +11488,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -12093,19 +11652,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -12477,10 +12024,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -12538,10 +12081,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -12578,10 +12117,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -12745,14 +12280,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -12906,10 +12433,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -13061,7 +12584,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_p_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -13125,10 +12648,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -13225,15 +12744,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -13405,15 +12916,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -13542,10 +13045,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -13713,7 +13212,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_p_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -13777,10 +13276,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -13877,15 +13372,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -14057,15 +13544,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -14194,10 +13673,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -14365,7 +13840,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_p_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -14421,10 +13896,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -14529,15 +14000,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -14581,7 +14044,7 @@
           "modifiers": []
         },
         {
-          "type": "Excluded",
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -14709,15 +14172,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -14869,19 +14324,15 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -15017,7 +14468,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_p_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -15073,10 +14524,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -15181,15 +14628,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -15229,7 +14668,7 @@
           "modifiers": []
         },
         {
-          "type": "Excluded",
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -15361,15 +14800,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -15521,19 +14952,15 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -15660,7 +15087,7 @@
         "title": "Natural Course of Activated Phosphoinositide 3-Kinase Delta Syndrome in Childhood and Adolescence.",
         "individualId": "P5",
         "comment": "",
-        "ageOfOnset": "P12Y",
+        "ageOfOnset": "P12M",
         "ageAtLastEncounter": "P25Y",
         "deceased": "na",
         "sex": "F"
@@ -15669,7 +15096,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_p_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -15725,10 +15152,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -15833,15 +15256,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -16013,15 +15428,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -16150,10 +15557,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -16312,7 +15715,7 @@
         "title": "Natural Course of Activated Phosphoinositide 3-Kinase Delta Syndrome in Childhood and Adolescence.",
         "individualId": "P6",
         "comment": "",
-        "ageOfOnset": "P8Y",
+        "ageOfOnset": "P8M",
         "ageAtLastEncounter": "P6Y",
         "deceased": "na",
         "sex": "M"
@@ -16321,7 +15724,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_p_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -16377,10 +15780,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -16485,7 +15884,23 @@
           "modifiers": []
         },
         {
-          "type": "Na",
+          "type": "Excluded",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Observed",
           "modifiers": []
         },
         {
@@ -16497,26 +15912,6 @@
           "modifiers": []
         },
         {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
           "type": "Na",
           "modifiers": []
         },
@@ -16530,10 +15925,6 @@
         },
         {
           "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Observed",
           "modifiers": []
         },
         {
@@ -16626,14 +16017,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -16814,10 +16197,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -16964,7 +16343,7 @@
         "title": "Natural Course of Activated Phosphoinositide 3-Kinase Delta Syndrome in Childhood and Adolescence.",
         "individualId": "P7",
         "comment": "",
-        "ageOfOnset": "P12Y",
+        "ageOfOnset": "P12M",
         "ageAtLastEncounter": "P31Y",
         "deceased": "na",
         "sex": "F"
@@ -16973,7 +16352,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_p_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -17029,10 +16408,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -17137,15 +16512,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -17185,7 +16552,7 @@
           "modifiers": []
         },
         {
-          "type": "Excluded",
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -17317,15 +16684,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -17477,19 +16836,15 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
+          "modifiers": []
+        },
+        {
+          "type": "Na",
           "modifiers": []
         },
         {
@@ -17625,7 +16980,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -17733,10 +17088,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -17782,14 +17133,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -17945,10 +17288,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -17978,10 +17317,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -18098,10 +17433,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -18277,7 +17608,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -18385,10 +17716,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -18434,14 +17761,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -18625,15 +17944,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -18710,10 +18021,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -18929,7 +18236,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_E1021K": 1
+        "c3061GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -19037,10 +18344,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -19109,14 +18412,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -19277,15 +18572,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -19362,10 +18649,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -19581,7 +18864,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_E525K": 1
+        "c1573GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -19689,10 +18972,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -19738,14 +19017,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -19929,10 +19200,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -19941,10 +19208,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -20014,10 +19277,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -20233,7 +19492,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_E525K": 1
+        "c1573GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -20341,10 +19600,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -20390,14 +19645,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -20581,15 +19828,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -20666,10 +19905,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -20885,7 +20120,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_E525K": 1
+        "c1573GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -20993,10 +20228,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -21042,14 +20273,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -21205,10 +20428,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -21245,10 +20464,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -21358,10 +20573,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -21537,7 +20748,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_E525K": 1
+        "c1573GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -21645,10 +20856,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -21694,14 +20901,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -21885,15 +21084,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -21970,10 +21161,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -22189,7 +21376,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_E525K": 1
+        "c1573GtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -22297,10 +21484,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -22346,14 +21529,6 @@
         },
         {
           "type": "Excluded",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -22509,10 +21684,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -22542,10 +21713,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -22662,10 +21829,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -22841,7 +22004,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "PIK3CD_SV_N334K": 1
+        "c1002CtoA_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -22949,10 +22112,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -22998,14 +22157,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -23161,10 +22312,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Excluded",
           "modifiers": []
         },
@@ -23201,10 +22348,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -23314,10 +22457,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -23569,10 +22708,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -23622,14 +22757,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -23842,15 +22969,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -23997,10 +23116,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -24149,7 +23264,7 @@
         "OMIM:615513"
       ],
       "alleleCountMap": {
-        "c3061GtoA_PIK3CD_NM_005026v5": 1
+        "c1246TtoC_PIK3CD_NM_005026v5": 1
       },
       "hpoData": [
         {
@@ -24221,10 +23336,6 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
           "modifiers": []
         },
@@ -24306,14 +23417,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -24497,15 +23600,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -24650,10 +23745,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -24953,19 +24044,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -25149,15 +24228,7 @@
           "modifiers": []
         },
         {
-          "type": "Na",
-          "modifiers": []
-        },
-        {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -25314,10 +24385,6 @@
         },
         {
           "type": "Observed",
-          "modifiers": []
-        },
-        {
-          "type": "Na",
           "modifiers": []
         },
         {
@@ -25467,50 +24534,41 @@
       "gHgvs": "NC_000001.11:g.9719924T>C",
       "pHgvs": "NP_005017.3:p.(Cys416Arg)",
       "variantKey": "c1246TtoC_PIK3CD_NM_005026v5"
+    },
+    "c1573GtoA_PIK3CD_NM_005026v5": {
+      "assembly": "hg38",
+      "chr": "chr1",
+      "position": 9720793,
+      "refAllele": "G",
+      "altAllele": "A",
+      "symbol": "PIK3CD",
+      "hgncId": "HGNC:8977",
+      "hgvs": "c.1573G>A",
+      "transcript": "NM_005026.5",
+      "gHgvs": "NC_000001.11:g.9720793G>A",
+      "pHgvs": "NP_005017.3:p.(Glu525Lys)",
+      "variantKey": "c1573GtoA_PIK3CD_NM_005026v5"
+    },
+    "c1002CtoA_PIK3CD_NM_005026v5": {
+      "assembly": "hg38",
+      "chr": "chr1",
+      "position": 9717608,
+      "refAllele": "C",
+      "altAllele": "A",
+      "symbol": "PIK3CD",
+      "hgncId": "HGNC:8977",
+      "hgvs": "c.1002C>A",
+      "transcript": "NM_005026.5",
+      "gHgvs": "NC_000001.11:g.9717608C>A",
+      "pHgvs": "NP_005017.3:p.(Asn334Lys)",
+      "variantKey": "c1002CtoA_PIK3CD_NM_005026v5"
     }
   },
-  "structuralVariants": {
-    "PIK3CD_SV_N334K": {
-      "label": "N334K",
-      "geneSymbol": "PIK3CD",
-      "transcript": "NM_005026.5",
-      "hgncId": "HGNC:8977",
-      "svType": "SV",
-      "chromosome": "1",
-      "variantKey": "PIK3CD_SV_N334K"
-    },
-    "PIK3CD_SV_E1021K": {
-      "label": "E1021K",
-      "geneSymbol": "PIK3CD",
-      "transcript": "NM_005026.5",
-      "hgncId": "HGNC:8977",
-      "svType": "SV",
-      "chromosome": "1",
-      "variantKey": "PIK3CD_SV_E1021K"
-    },
-    "PIK3CD_SV_p_E1021K": {
-      "label": "p.E1021K",
-      "geneSymbol": "PIK3CD",
-      "transcript": "NM_005026.5",
-      "hgncId": "HGNC:8977",
-      "svType": "SV",
-      "chromosome": "1",
-      "variantKey": "PIK3CD_SV_p_E1021K"
-    },
-    "PIK3CD_SV_E525K": {
-      "label": "E525K",
-      "geneSymbol": "PIK3CD",
-      "transcript": "NM_005026.5",
-      "hgncId": "HGNC:8977",
-      "svType": "SV",
-      "chromosome": "1",
-      "variantKey": "PIK3CD_SV_E525K"
-    }
-  },
+  "structuralVariants": {},
   "intergenicVariants": {},
   "phetoolsSchemaVersion": "0.4",
   "hpoVersion": "2026-06-23",
-  "cohortAcronym": "PIK3CD_ESID4HPO APDS1 cohort",
+  "cohortAcronym": "PIK3CD_IMD14A",
   "curationHistory": [
     {
       "orcid": "0000-0002-0736-9199",
@@ -25523,6 +24581,10 @@
     {
       "orcid": "0000-0002-1526-4557",
       "date": "2026-07-31"
+    },
+    {
+      "orcid": "0009-0004-8124-8864",
+      "date": "2026-11-08"
     }
   ]
 }
