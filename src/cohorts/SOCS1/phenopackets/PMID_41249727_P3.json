@@ -7,18 +7,6 @@
   "phenotypicFeatures": [
     {
       "type": {
-        "id": "HP:0002788",
-        "label": "Recurrent upper respiratory tract infections"
-      }
-    },
-    {
-      "type": {
-        "id": "HP:0002315",
-        "label": "Headache"
-      }
-    },
-    {
-      "type": {
         "id": "HP:0005403",
         "label": "Decreased total T cell count"
       }
