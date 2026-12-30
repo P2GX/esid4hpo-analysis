@@ -72,13 +72,6 @@
     },
     {
       "type": {
-        "id": "HP:0410300",
-        "label": "Complete or near-complete absence of specific antibody response to unconjugated pneumococcus polysaccharide"
-      },
-      "excluded": true
-    },
-    {
-      "type": {
         "id": "HP:0002960",
         "label": "Autoimmunity"
       }

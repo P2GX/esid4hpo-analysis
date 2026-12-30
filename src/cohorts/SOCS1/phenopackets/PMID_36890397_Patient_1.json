@@ -58,10 +58,9 @@
     },
     {
       "type": {
-        "id": "HP:0010975",
-        "label": "Abnormal total B cell count"
-      },
-      "excluded": true
+        "id": "HP:0010976",
+        "label": "Decreased total B cell count"
+      }
     },
     {
       "type": {
