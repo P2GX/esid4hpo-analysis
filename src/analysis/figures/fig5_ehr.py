@@ -43,10 +43,10 @@ C_INK, C_MUTED, C_RULE = "#003754", "#5f7078", "#c4c9ce"
 C_NEWTERM, C_REPARENT = "#4e7e96", "#c8a870"   # Figure 1: new terms navy, re-parented gold
 C_TINT = "#dde4e8"
 # working-group domain of each immune-branch term, from Figure 1's term table; BIH palette in fixed order
-DOMAIN_COLOR = {"Infections": "#4e7e96", "Flow cytometry /\nimmunophenotyping": "#6cbcc5",
-                "Antibodies /\nhumoral": "#c8a870", "Other immune": "#a6a3cd"}
-DOMAIN_LABEL = {"Infections": "infections", "Flow cytometry /\nimmunophenotyping": "flow cytometry / immunophenotyping",
-                "Antibodies /\nhumoral": "antibodies / humoral", "Other immune": "other immune"}
+DOMAIN_COLOR = {"Unusual infections": "#4e7e96", "Cellular immunity": "#6cbcc5",
+                "Humoral immunity": "#c8a870", "Other immune": "#a6a3cd"}
+DOMAIN_LABEL = {"Unusual infections": "unusual infections", "Cellular immunity": "cellular immunity",
+                "Humoral immunity": "humoral immunity", "Other immune": "other immune"}
 
 UNIT_ORDER = ["clinic_letters", "icd10", "histology", "imaging", "combined"]
 UNIT_LABEL = {"clinic_letters": "Clinic letters", "icd10": "ICD-10 codes",

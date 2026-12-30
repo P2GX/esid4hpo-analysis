@@ -52,9 +52,9 @@ NEW_TAG = "v2026-06-23"
 ROOTS = ["HP:0002715"]        # Abnormality of the immune system
 
 GROUPS = {
-    "Flow cytometry /\nimmunophenotyping": ["HP:0010987"],
-    "Antibodies /\nhumoral":               ["HP:0005368"],
-    "Infections":                          ["HP:0032101"],
+    "Cellular immunity":  ["HP:0010987"],
+    "Humoral immunity":   ["HP:0005368"],
+    "Unusual infections": ["HP:0032101"],
 }
 OTHER_LABEL = "Other immune"
 
