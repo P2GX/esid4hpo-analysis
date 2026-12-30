@@ -15,9 +15,9 @@ date of generated lines is fixed to 2026-11-08, so a rerun reproduces these file
 
 | archive | release | contents |
 | --- | --- | --- |
-| `hpoa_adjusted_new.tar.gz` | v2026-06-23 | `phenotype_augmented.hpoa`: released corpus augmented with the three cohorts; `phenotype_PMID_<n>.hpoa`: one leave-one-publication-out copy per source publication (20) |
-| `hpoa_adjusted_new_stock.tar.gz` | v2026-06-23 | released corpus, unaugmented, leave-one-publication-out for the three publications it cites (`PMID:24136356`, `PMID:24165795`, `PMID:33087723`) |
-| `hpoa_adjusted_old.tar.gz` | v2024-08-13 | released corpus of the pre-workshop release, leave-one-publication-out for the same three publications |
+| `hpoa_adjusted_new.tar.gz` | v2026-06-23 | `phenotype_augmented.hpoa`: released corpus augmented with the three cohorts; `phenotype_PMID_<n>.hpoa`: one leave-one-publication-out copy per source publication (22) |
+| `hpoa_adjusted_new_stock.tar.gz` | v2026-06-23 | released corpus, unaugmented, leave-one-publication-out for the four publications it cites for the three diseases (`PMID:24136356`, `PMID:24165795`, `PMID:26279205`, `PMID:33087723`) |
+| `hpoa_adjusted_old.tar.gz` | v2024-08-13 | released corpus of the pre-workshop release, leave-one-publication-out for the same four publications |
 
 Each archive also holds the hpoadj provenance tables: `augmentation_summary.tsv` (per disease:
 cohort size, PMIDs, annotation lines added, pooled, superseded, retained beside the cohort line)

@@ -38,6 +38,8 @@ src/
     rerun_all.sh                     build hpoadj, run the above, print next steps
     zenodo/                          package the generated HPOA files for Zenodo, fetch them back
     separation_analysis.py           between-disease separation of individuals (Supplementary Figure S4, Table S8)
+    sensitivity_checks.py            rank ties (tableS4e) and present-feature summaries (tableS6b, tableS6c), run after the notebook
+    variant_classification.py        variants of the cohort phenopackets with their ClinVar classification, cohort VCF
     ehr_ic.py                        EHR arm: IC per individual and source from the Southampton term counts
     figures/                         fig1_ontology_stats.py (Figure 1c), fig2_curation_examples.py (Figure 2), fig3_panels.py (run by the notebook), fig5_ehr.py (Figure 5, S2)
     _tools/                          LIRICAL distribution (not tracked)
@@ -90,8 +92,8 @@ frequency pooled over all cohort publications using true-path (ancestor-aware) c
 denominator equal to the cohort size, and every contributing PMID in the reference field.
 Pre-existing annotations are superseded where they derive from a publication the cohort
 re-curates, and pooled with the cohort counts where they derive from an independent
-publication. In the current run this raises the disease profiles to 149 (`OMIM:615513`), 285
-(`OMIM:616576`) and 176 (`OMIM:619375`) distinct observed phenotype terms; the number of
+publication. In the current run this raises the disease profiles to 149 (`OMIM:615513`), 222
+(`OMIM:616576`) and 175 (`OMIM:619375`) distinct observed phenotype terms; the number of
 annotation lines added, pooled and superseded per disease is written to
 `_work/hpoa_adjusted/<arm>/augmentation_summary.tsv`. Only phenotype annotations (aspect `P`)
 are superseded or pooled; onset and inheritance annotations are kept as released. A pre-existing
@@ -140,10 +142,17 @@ cd src/analysis && bash rerun_all.sh
 #    from step 1), LIRICAL rank tables, supplementary tables and figures
 jupyter lab src/analysis/esid4hpo_analysis.ipynb
 
-# 3. between-disease separation (Supplementary Figure S4, Table S8) and the
-#    worked examples of Figure 2; both need only the two hp.json files
+# 3. between-disease separation (Supplementary Figure S4, Table S8; reads the cohort
+#    phenopackets and the two hp.json files) and the worked examples of Figure 2
+#    (needs only the two hp.json files)
 cd src/analysis && python separation_analysis.py
 cd figures && python fig2_curation_examples.py
+
+# 4. after the notebook: rank ties and present-feature summaries (tableS4e, tableS6b,
+#    tableS6c; reads the notebook and LIRICAL output), and the variant table with the
+#    ClinVar classifications (needs NCBI access; --offline skips the lookup)
+cd src/analysis && python sensitivity_checks.py
+python variant_classification.py
 ```
 
 `run_lirical_adjusted.py --dry-run` prints the plan without running anything. Two things
