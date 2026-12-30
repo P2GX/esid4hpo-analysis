@@ -7,12 +7,6 @@
   "phenotypicFeatures": [
     {
       "type": {
-        "id": "HP:0000010",
-        "label": "Recurrent urinary tract infections"
-      }
-    },
-    {
-      "type": {
         "id": "HP:0030757",
         "label": "Tooth abscess"
       },
@@ -41,6 +35,12 @@
       "type": {
         "id": "HP:0000554",
         "label": "Uveitis"
+      }
+    },
+    {
+      "type": {
+        "id": "HP:0002788",
+        "label": "Recurrent upper respiratory tract infections"
       }
     },
     {
@@ -179,7 +179,7 @@
   ],
   "interpretations": [
     {
-      "id": "6V60WnZz1HEkdVYWeQy9x7CM",
+      "id": "NxQWI65O83rpw8cPZxZkaBck",
       "progressStatus": "SOLVED",
       "diagnosis": {
         "disease": {
@@ -246,14 +246,14 @@
     }
   ],
   "metaData": {
-    "created": "2026-07-19T12:36:27.982557Z",
+    "created": "2026-12-14T20:55:49.498071Z",
     "createdBy": "0009-0004-8124-8864",
     "resources": [
       {
         "id": "hp",
         "name": "human phenotype ontology",
         "url": "http://purl.obolibrary.org/obo/hp.owl",
-        "version": "2026-06-23",
+        "version": "2026-12-09",
         "namespacePrefix": "HP",
         "iriPrefix": "http://purl.obolibrary.org/obo/HP_"
       },
@@ -282,7 +282,7 @@
         "iriPrefix": "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/"
       }
     ],
-    "phenopacketSchemaVersion": "2",
+    "phenopacketSchemaVersion": "2.0.2",
     "externalReferences": [
       {
         "id": "PMID:34421895",
