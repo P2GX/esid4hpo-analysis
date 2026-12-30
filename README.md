@@ -191,7 +191,7 @@ Not tracked: the HPO/LIRICAL data bundles, the LIRICAL distribution, the generat
 copies (~1 GB) and the full LIRICAL benchmark output (~300 MB). All of these are regenerated
 by the commands above. The generated HPOA files (the augmented corpus and every
 leave-one-publication-out copy, for all three knowledge bases) are deposited on Zenodo,
-doi:10.5281/zenodo.24058794, and can be restored without rerunning hpoadj:
+doi:10.5281/zenodo.25808855, and can be restored without rerunning hpoadj:
 
 ```bash
 cd src/analysis && bash zenodo/fetch_hpoa_adjusted.sh

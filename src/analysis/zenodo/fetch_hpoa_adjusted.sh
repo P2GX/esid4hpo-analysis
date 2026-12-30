@@ -6,7 +6,7 @@
 #   ZENODO_RECORD=1234567 bash zenodo/fetch_hpoa_adjusted.sh
 set -euo pipefail
 
-ZENODO_RECORD="${ZENODO_RECORD:-24058794}"
+ZENODO_RECORD="${ZENODO_RECORD:-25808855}"
 BASE="https://zenodo.org/records/${ZENODO_RECORD}/files"
 
 ANALYSIS_DIR="$(cd "$(dirname "$0")/.." && pwd)"
