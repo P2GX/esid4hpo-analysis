@@ -2,7 +2,9 @@
 # FIGURE 3 - information content (panels A and C)
 #   A  paired per-patient IC per cohort (mean paired delta-IC with 95% CI;
 #      Wilcoxon/Holm stays in the stats table, not on the panel)
+#      -> Figure 3b, saved as fig3B_paired_ic.png
 #   C  fraction of annotations using post-workshop terms
+#      -> Figure 3a, saved as fig3A_post_workshop_fraction.png
 #
 # Panels are saved separately (png) in FPATH_FIGS for assembly
 # in PowerPoint.
@@ -278,7 +280,7 @@ FPATH_WORK.mkdir(parents=True, exist_ok=True)
 stats_tbl.to_csv(FPATH_WORK / "intermediate/fig3_ic_stats.csv", index=False)
 
 if "A" in FIG3_PANELS:
-    save_panel(fig3_panelA(df_patient, stats_tbl), "fig3A_paired_ic")
+    save_panel(fig3_panelA(df_patient, stats_tbl), "fig3B_paired_ic")
 if "C" in FIG3_PANELS:
-    save_panel(fig3_panelC(df_patient), "fig3B_post_workshop_fraction")
+    save_panel(fig3_panelC(df_patient), "fig3A_post_workshop_fraction")
 print("Figure 3 done.")

@@ -63,14 +63,15 @@ repository.
 
 | Supplement | file in `src/analysis/_work/` |
 | --- | --- |
+| Table S1b (variant, ClinVar classification and term counts per individual) | `tables/variant_classification_individuals.csv`, `variant_classification.csv` |
 | Table S2 (Figure 1c counts) | `tables/tableS2_immune_branch_counts.csv` |
 | Table S3a to d (information content) | `tables/tableS3a_ic_summary.csv`, `tableS3b_ic_undefined.csv`, `tableS3c_term_novelty.csv`, `tableS3d_ic_structural.csv` |
-| Table S4a to d (LIRICAL) | `tables/tableS4a_lirical_vocabulary.csv`, `tableS4b_lirical_annotations.csv`, `tableS4c_lirical_main.csv`, `tableS4d_lirical_main_loo.csv` |
+| Table S4a to e (LIRICAL) | `tables/tableS4a_lirical_vocabulary.csv`, `tableS4b_lirical_annotations.csv`, `tableS4c_lirical_main.csv`, `tableS4d_lirical_main_loo.csv`, `tableS4e_rank_ties.csv` |
 | Table S5 (EHR) | `tables/tableS5_ehr_summary.csv` |
 | Table S6 (excluded features omitted) | `tables/tableS6_ic_excluded_omitted.csv` |
 | Table S7 (disease profile sizes) | `tables/tableS7_profile_sizes.csv` |
 | Table S8a, b (separation) | `tables/tableS8a_separation_cohorts.csv`, `tableS8b_separation_global.csv` |
-| Figures 1c, 2, 3a, 3b, 4, 5 | `figures/fig1C_immune_branch.png`, `fig2_curation_examples.png`, `fig3A_paired_ic.png`, `fig3B_post_workshop_fraction.png`, `fig4_lirical_decomposition.png`, `fig5_ehr.png` |
+| Figures 1c, 2, 3a, 3b, 4, 5 | `figures/fig1C_immune_branch.png`, `fig2_curation_examples.png`, `fig3A_post_workshop_fraction.png`, `fig3B_paired_ic.png`, `fig4_lirical_decomposition.png`, `fig5_ehr.png` |
 | Figures S1 to S4 | `figures/figS1_lirical_main.png`, `figS2_ehr_terms.png`, `figS3_ic_structural.png`, `figS4_separation_mds.png` |
 
 `figures/lirical_main_loo_sensitivity.png` is the figure counterpart of Table S4d and is not part
