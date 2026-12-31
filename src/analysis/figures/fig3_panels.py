@@ -270,7 +270,8 @@ def fig3_panelC(df_patient):
 
 
 # ------------------------------------------------------------- driver
-print(f"Figure 3 -> {FPATH_FIGS}")
+_rel = globals().get("rel", str)
+print(f"Figure 3 -> {_rel(FPATH_FIGS)}")
 stats_tbl = ic_stats(df_patient, alternative="two-sided")
 try:
     display(stats_tbl.round(4))

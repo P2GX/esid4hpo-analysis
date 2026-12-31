@@ -82,7 +82,7 @@ def main():
                 entry = table.get((disease, pmid))
                 row[name] = entry[1] if entry else full[name.removesuffix("_loo")].get(disease, 0)
             writer.writerow(row)
-    print(f"wrote {OUTPUT} ({len(keys)} rows)")
+    print(f"wrote {OUTPUT.relative_to(ANALYSIS_DIR.parent.parent)} ({len(keys)} rows)")
 
 
 if __name__ == "__main__":

@@ -154,7 +154,7 @@ def read_summary(kb: str):
     with open(path) as handle:
         for row in csv.DictReader(handle, delimiter="\t"):
             if row["adjusted_hpoa"] != "-":
-                adjusted[row["pmid"]] = Path(row["adjusted_hpoa"])
+                adjusted[row["pmid"]] = kb_root(kb) / Path(row["adjusted_hpoa"]).name
             if row["status"] == "INSUFFICIENT_DATA":
                 insufficient.append((row["phenopacket_id"], row["pmid"], row["disease_id"]))
     return adjusted, insufficient
